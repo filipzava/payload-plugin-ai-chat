@@ -1,3 +1,5 @@
+
+
 # 🚀 AI Chat Payload Plugin
 
 The AI Chat Payload Plugin is a plugin for Payload CMS that adds ChatGPT-like functionality to your collection. It enables seamless interaction with ChatGPT models within Payload and provides out-of-the-box chat completion and admin chat completion endpoints. This README file provides instructions on how to install and use the plugin.
@@ -92,6 +94,6 @@ This repository includes a fully working, self-seeding instance of Payload. To s
 3. Navigate to the `dev` directory and run `yarn` to install the dev dependencies.
 4. Run `yarn dev` to start the dev server.
 5. Open [http://localhost:3000/admin](http://localhost:3000/admin) in your browser.
-6. Log in using the username `dev@payloadcms.com` and password `test`.
+6. Log in using the email `dev@payloadcms.com` and password `test`.
 
 The dev allows you to test and make changes to the plugin. Keep in mind that the dev database is automatically seeded on every startup, and any changes you make to the data will be destroyed each time you reboot the app.
